@@ -200,7 +200,7 @@ export default function Contact() {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="Ravi Kumar"
+                      placeholder="Enter your name"
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-primary-500 focus:bg-white/8 transition-all duration-200"
                     />
                   </div>
@@ -215,7 +215,7 @@ export default function Contact() {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      placeholder="ravi@example.com"
+                      placeholder="XYZ@example.com"
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-primary-500 focus:bg-white/8 transition-all duration-200"
                     />
                   </div>
@@ -232,7 +232,7 @@ export default function Contact() {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+91 8591396027"
+                      placeholder="+91 XXXXXXXXXX"
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-primary-500 focus:bg-white/8 transition-all duration-200"
                     />
                   </div>
