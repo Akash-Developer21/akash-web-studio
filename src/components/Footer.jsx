@@ -152,24 +152,24 @@ export default function Footer() {
             <h3 className="font-display font-semibold text-white mb-5 text-sm tracking-wide uppercase">Get In Touch</h3>
             <ul className="space-y-4">
               <li>
-                <a href="mailto:hello@akashwebstudio.com" className="flex items-center gap-3 text-slate-500 text-sm hover:text-primary-400 transition-colors duration-200 group">
+                <a href="mailto:shashikant854503@gmail.com" className="flex items-center gap-3 text-slate-500 text-sm hover:text-primary-400 transition-colors duration-200 group">
                   <div className="w-8 h-8 rounded-lg bg-blue-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-blue-500/20 transition-colors">
                     <Mail size={14} className="text-blue-400" />
                   </div>
-                  hello@akashwebstudio.com
+                  shashikant854503@gmail.com
                 </a>
               </li>
               <li>
-                <a href="tel:+919876543210" className="flex items-center gap-3 text-slate-500 text-sm hover:text-primary-400 transition-colors duration-200 group">
+                <a href="tel:+918591396027" className="flex items-center gap-3 text-slate-500 text-sm hover:text-primary-400 transition-colors duration-200 group">
                   <div className="w-8 h-8 rounded-lg bg-green-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-green-500/20 transition-colors">
                     <Phone size={14} className="text-green-400" />
                   </div>
-                  +91 98765 43210
+                  +91 58913 96027
                 </a>
               </li>
               <li>
                 <a
-                  href="https://wa.me/919876543210"
+                  href="https://wa.me/918591396027"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-slate-500 text-sm hover:text-green-400 transition-colors duration-200 group"

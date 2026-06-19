@@ -109,7 +109,7 @@ export default function FAQ() {
         <div className="text-center mt-12">
           <p className="text-slate-500 mb-4">Still have questions?</p>
           <a
-            href="https://wa.me/919876543210?text=Hi%20Akash%2C%20I%20have%20a%20question%20about%20your%20web%20design%20services."
+            href="https://wa.me/918591396027?text=Hi%20Akash%2C%20I%20have%20a%20question%20about%20your%20web%20design%20services."
             target="_blank"
             rel="noopener noreferrer"
             className="btn-outline inline-flex items-center gap-2 text-sm"
